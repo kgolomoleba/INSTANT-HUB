@@ -28,3 +28,7 @@ dist-ssr
 *.tsbuildinfo
 
 dist-demo
+# Single-file demo bundles (docs/berg-river-project.md): generated, not committed
+/berg-river.html
+/instant-hub.html
+/berg-river/berg-river.html
